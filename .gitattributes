@@ -30,7 +30,7 @@
 /phpstan.neon.dist export-ignore
 /phpunit.xml.dist export-ignore
 /properdocs.yml export-ignore
-/samples export-ignore
+#/samples export-ignore
 /tests export-ignore
 /zensical.classic.toml export-ignore
 /zensical.toml export-ignore
